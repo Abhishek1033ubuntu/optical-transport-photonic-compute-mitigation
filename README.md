@@ -9,7 +9,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24829622-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24829622)  
 
 **Author:** Abhishek Singh (`ORCID: 0009-0004-6913-096X` | `GitHub: Abhishek1033ubuntu`)  
-**AI Collaborative Support:** Google Gemini (`team Gemini AI`)
+**AI Collaborative Support:** Google Gemini (`Team Gemini AI`)
 
 > **Scope Note:** This repository presents a simulated proof-of-concept (POC) challenge-mitigation study across five optical transport and photonic compute profiles (**Profiles A–E**). It focuses strictly on physical, material, DSP, and closed-loop control mitigation rather than production software, hardware implementation mapping, or commercial cost modeling.
 
