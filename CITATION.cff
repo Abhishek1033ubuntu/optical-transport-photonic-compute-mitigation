@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Multi-Profile Optical Transport & Photonic Compute — Challenge Mitigation POC"
+message: "If you reference this simulated proof-of-concept study, please cite the author and note AI collaborative support."
+type: software
+version: "1.0.0"
+date-released: "2026-12-04"
+repository-code: "https://github.com/Abhishek1033ubuntu/optical-transport-photonic-compute-mitigation"
+abstract: "Simulated proof-of-concept (POC) challenge-mitigation models across five optical transport and photonic compute profiles (Profiles A-E), covering sweet-spot launch power evaluation, a graded low-nonlinear photonic compute mesh upgrade, stress testing under 35 K thermal drift and +4 dB excess loss, and frame-by-frame soft-margin hysteresis and probe-sounding convergence."
+keywords:
+  - optical-transport
+  - photonic-compute
+  - kerr-xpm
+  - thermal-drift
+  - hysteresis-control
+  - proof-of-concept
+license: "MIT"
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+contact:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+notes: "Developed with Google Gemini (team Gemini AI) as AI collaborative support for simulated proof-of-concept technological IP."
