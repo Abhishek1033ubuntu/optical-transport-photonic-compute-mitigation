@@ -5,7 +5,8 @@
 [![Model](https://img.shields.io/badge/Type-Simulated%20POC%20IP-informational)](#)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
-[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717?logo=github)](https://github.com/Abhishek1033ubuntu)
+[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717?logo=github)](https://github.com/Abhishek1033ubuntu)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24829622-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24829622)  
 
 **Author:** Abhishek Singh (`ORCID: 0009-0004-6913-096X` | `GitHub: Abhishek1033ubuntu`)  
 **AI Collaborative Support:** Google Gemini (`team Gemini AI`)
