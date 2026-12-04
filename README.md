@@ -81,3 +81,13 @@ FEC Margin (dB)
 * `src/02_stress_test_35k_4db.py` — Open-loop shock evaluation under `35 K` thermal drift and `+4.0 dB` extra link loss.
 * `src/03_closed_loop_hysteresis_convergence.py` — Frame-by-frame closed-loop simulation with `10.5 / 11.2 dB` hysteresis, `probe_period = 4`, and 2-frame persistence stability guard.
 * `References.md` — Intellectual property policy withholding public literature references on GitHub (available on request).
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
+
